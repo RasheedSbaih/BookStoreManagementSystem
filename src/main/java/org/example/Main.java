@@ -3,7 +3,7 @@ package org.example;
 import java.util.Scanner;
 
 public class Main {
-    public static void Main(String [] args) {
+    public static void main(String [] args) {
         BookStore bs = new BookStore();
         bs.loadFromFile();
 
